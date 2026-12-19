@@ -53,7 +53,7 @@ To deploy this project run , Make sure Python 3.10 or newer is installed on your
 ```
 2) Clone the Repository
 ```bash
-  git clone https://github.com/TanishTiwari/ATM-Management-System.git
+  git clone https://github.com/TanishhTiwarii/ATM-Management-System.git
 ```
 3) Open the Project Folder
 ```bash
